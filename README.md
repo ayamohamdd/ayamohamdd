@@ -149,7 +149,7 @@ class AyaMohamed extends SoftwareEngineer {
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayamohamdd/ayamohamdd/output/github-contribution-grid-snake.svg"/>
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/ayamohamdd/ayamohamdd/output/github-contribution-grid-snake-dark.svg"/>
   </picture>
-</p> --> -->
+</p> --> 
 
 ---
 
