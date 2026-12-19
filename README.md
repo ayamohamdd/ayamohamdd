@@ -1,16 +1,14 @@
-## Hi there 👋
+# Hi, I'm Aya Mohamed 👋
 
-<!--
-**ayamohamdd/ayamohamdd** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+**Flutter & SAP Business One Developer** · Cairo, Egypt
 
-Here are some ideas to get you started:
+- 💼 Flutter & SAP Business One Developer at BBETER · Freelance at IMIDOS
+- 📱 Built **نسمات الذكر**, live on Google Play
+- 🎓 Ain Shams University
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### 🛠️ Tech
+Flutter · Dart · SAP Business One · DI API · Service Layer · SQL
+
+### 📫 Contact
+- LinkedIn: [aya-mohammed1839](https://www.linkedin.com/in/aya-mohammed1839/)
+- Email: your-email@example.com
