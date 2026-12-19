@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="260" viewBox="0 0 1200 260">
+  <!-- Animated profile header. Edit the two <text> lines to change the wording. -->
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#06142b"/>
+      <stop offset="0.6" stop-color="#0b2447"/>
+      <stop offset="1" stop-color="#123a6b"/>
+    </linearGradient>
+    <linearGradient id="w1" x1="0" x2="1">
+      <stop offset="0" stop-color="#3fa9f5" stop-opacity="0.55"/>
+      <stop offset="1" stop-color="#8b7cf6" stop-opacity="0.55"/>
+    </linearGradient>
+    <linearGradient id="w2" x1="0" x2="1">
+      <stop offset="0" stop-color="#8b7cf6" stop-opacity="0.35"/>
+      <stop offset="1" stop-color="#3fa9f5" stop-opacity="0.35"/>
+    </linearGradient>
+    <pattern id="dots" width="22" height="22" patternUnits="userSpaceOnUse">
+      <circle cx="2" cy="2" r="1.2" fill="#ffffff" fill-opacity="0.08"/>
+    </pattern>
+    <clipPath id="clip"><rect width="1200" height="260" rx="14"/></clipPath>
+  </defs>
+  <style>
+    .wave1 { animation: slide 9s linear infinite; }
+    .wave2 { animation: slide 14s linear infinite reverse; }
+    @keyframes slide { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+    .name { font: 700 64px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #ffffff;
+            opacity: 0; animation: rise 1.2s ease-out 0.2s forwards; }
+    .sub  { font: 600 22px 'Segoe UI', Ubuntu, 'Helvetica Neue', Arial, sans-serif; fill: #8fd0ff; letter-spacing: 1px;
+            opacity: 0; animation: rise 1.2s ease-out 0.7s forwards; }
+    .chip { opacity: 0; animation: rise 1s ease-out 1.2s forwards; }
+    @keyframes rise { from { opacity: 0; transform: translateY(14px); } to { opacity: 1; transform: translateY(0); } }
+    .blink { animation: blink 1.6s ease-in-out infinite; }
+    @keyframes blink { 50% { opacity: 0.25; } }
+  </style>
+
+  <g clip-path="url(#clip)">
+    <rect width="1200" height="260" fill="url(#bg)"/>
+    <rect width="1200" height="260" fill="url(#dots)"/>
+    <!-- angled bands, like the LinkedIn banner -->
+    <polygon points="60,-10 210,-10 60,140 -90,140" fill="#3fa9f5" opacity="0.18"/>
+    <polygon points="190,-10 270,-10 120,140 40,140" fill="#8b7cf6" opacity="0.18"/>
+
+    <!-- moving waves (each path is two identical 1200px periods) -->
+    <g class="wave2">
+      <path fill="url(#w2)" d="M0 205 C150 175 300 235 450 205 C600 175 750 235 900 205 C1050 175 1200 235 1200 205
+        C1350 175 1500 235 1650 205 C1800 175 1950 235 2100 205 C2250 175 2400 235 2400 205 V260 H0 Z"/>
+    </g>
+    <g class="wave1">
+      <path fill="url(#w1)" d="M0 225 C200 200 400 250 600 225 C800 200 1000 250 1200 225
+        C1400 200 1600 250 1800 225 C2000 200 2200 250 2400 225 V260 H0 Z"/>
+    </g>
+
+    <text class="name" x="600" y="112" text-anchor="middle">Aya Mohamed</text>
+    <text class="sub"  x="600" y="152" text-anchor="middle">SOFTWARE ENGINEER · FLUTTER &amp; SAP BUSINESS ONE</text>
+    <g class="chip">
+      <rect x="497" y="168" width="206" height="28" rx="14" fill="#8b7cf6" fill-opacity="0.18" stroke="#8b7cf6" stroke-opacity="0.6"/>
+      <circle class="blink" cx="516" cy="182" r="5" fill="#b3a8ff"/>
+      <text x="611" y="187" text-anchor="middle" font-family="Segoe UI, Ubuntu, Arial, sans-serif" font-size="14" font-weight="600" fill="#d6d0ff">Now learning .NET &amp; C#</text>
+    </g>
+  </g>
+</svg>

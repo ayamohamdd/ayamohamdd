@@ -1,6 +1,6 @@
 <!-- ════════════════ HEADER ════════════════ -->
 <p align="center">
-  Aya Mohamed
+  <img src="assets/header.svg" alt="Aya Mohamed: Software Engineer, Flutter &amp; SAP Business One" width="100%"/>
 </p>
 
 <p align="center">
@@ -23,7 +23,7 @@
 ```dart
 class AyaMohamed extends SoftwareEngineer {
   final role        = 'Flutter & SAP Business One Developer';
-  final location    = 'Cairo, Egypt 🇪🇬';
+  final location    = 'Cairo, Egypt';
   final experience  = '2+ years — mobile & enterprise apps';
   final workingAt   = ['Bbeter (SAP B1 Partner)', 'Imidos (Freelance)'];
   final education   = 'B.Sc. Computer Science — Ain Shams University (GPA 3.5)';
@@ -165,5 +165,5 @@ class AyaMohamed extends SoftwareEngineer {
 
 <!-- ════════════════ FOOTER ════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:3fa9f5,50:0b2447,100:06142b&height=120&section=footer" width="100%" alt=""/>
+  <img src="assets/footer.svg" width="100%" alt=""/>
 </p>

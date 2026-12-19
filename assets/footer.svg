@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="110" viewBox="0 0 1200 110">
+  <defs>
+    <linearGradient id="f1" x1="0" x2="1">
+      <stop offset="0" stop-color="#3fa9f5"/><stop offset="1" stop-color="#8b7cf6"/>
+    </linearGradient>
+    <linearGradient id="f2" x1="0" x2="1">
+      <stop offset="0" stop-color="#0b2447"/><stop offset="1" stop-color="#06142b"/>
+    </linearGradient>
+  </defs>
+  <style>
+    .a { animation: s 10s linear infinite; } .b { animation: s 15s linear infinite reverse; }
+    @keyframes s { from { transform: translateX(0); } to { transform: translateX(-1200px); } }
+  </style>
+  <g class="b"><path fill="url(#f1)" opacity="0.45" d="M0 40 C200 15 400 65 600 40 C800 15 1000 65 1200 40 C1400 15 1600 65 1800 40 C2000 15 2200 65 2400 40 V110 H0 Z"/></g>
+  <g class="a"><path fill="url(#f2)" d="M0 60 C150 40 300 80 450 60 C600 40 750 80 900 60 C1050 40 1200 80 1200 60 C1350 40 1500 80 1650 60 C1800 40 1950 80 2100 60 C2250 40 2400 80 2400 60 V110 H0 Z"/></g>
+</svg>
