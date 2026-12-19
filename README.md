@@ -132,7 +132,7 @@ class AyaMohamed extends SoftwareEngineer {
 
 ---
 
-## 📊 GitHub Stats
+<!-- ## 📊 GitHub Stats
 
 <p align="center">
   <img height="170" src="https://github-readme-stats.vercel.app/api?username=ayamohamdd&show_icons=true&hide_border=true&bg_color=0d1b33&title_color=3fa9f5&icon_color=8b7cf6&text_color=c9d6ea&rank_icon=github" alt="GitHub stats"/>
@@ -143,13 +143,13 @@ class AyaMohamed extends SoftwareEngineer {
 </p>
 
 <!-- Snake animation: generated daily by .github/workflows/snake.yml into the "output" branch -->
-<p align="center">
+<!-- <p align="center">
   <picture>
     <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/ayamohamdd/ayamohamdd/output/github-contribution-grid-snake-dark.svg"/>
     <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/ayamohamdd/ayamohamdd/output/github-contribution-grid-snake.svg"/>
     <img alt="Contribution snake" src="https://raw.githubusercontent.com/ayamohamdd/ayamohamdd/output/github-contribution-grid-snake-dark.svg"/>
   </picture>
-</p>
+</p> --> -->
 
 ---
 
