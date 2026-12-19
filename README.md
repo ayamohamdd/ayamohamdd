@@ -1,6 +1,6 @@
 <!-- ════════════════ HEADER ════════════════ -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:06142b,50:0b2447,100:3fa9f5&height=210&section=header&text=Aya%20Mohamed&fontSize=64&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Software%20Engineer%20%E2%80%94%20Flutter%20%26%20SAP%20Business%20One&descAlignY=58&descSize=20" alt="Aya Mohamed" width="100%"/>
+  Aya Mohamed
 </p>
 
 <p align="center">
